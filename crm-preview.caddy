@@ -1,0 +1,6 @@
+
+crm.sanderinvestment.de {
+    root * /etc/caddy/sander-crm-preview
+    header X-Robots-Tag "noindex, nofollow"
+    file_server
+}
